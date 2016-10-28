@@ -2,7 +2,7 @@
 
 No terminal, digite:
 
-> sudo pip install flask
+> ~$ sudo pip install flask
 
-> sudo pip install flask-restful
+> ~$ sudo pip install flask-restful
 
